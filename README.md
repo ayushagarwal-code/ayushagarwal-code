@@ -25,3 +25,7 @@ I build **local-first, privacy-respecting utilities** for desktop and mobile—s
 - **Zero-cloud by default:** Loopback-only dashboards, LAN/Tailscale sync, and offline-first storage
 - **Cross-platform reach:** Windows launchers, PWAs, and companion Android APKs
 - **Practical security:** Authenticated encryption, static rule engines, and verifiable releases
+
+## Contact
+
+Email: [ayush.aggarwal2832724@gmail.com](mailto:ayush.aggarwal2832724@gmail.com)
