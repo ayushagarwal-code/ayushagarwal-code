@@ -6,7 +6,6 @@ I build **local-first, privacy-respecting utilities** for desktop and mobile—s
 
 | App | What it solves | Try / Download | Stack |
 | :--- | :--- | :--- | :--- |
-| **[BackupWatch](https://github.com/ayushagarwal-code/BackupWatch)** | Encrypted off-drive backups (AES-256-GCM + scrypt) with proof-of-restore verification & local dashboard | [Live Demo](https://ayushagarwal-code.github.io/BackupWatch/) | Python |
 | **[SkillGuard](https://github.com/ayushagarwal-code/SkillGuard)** | Offline AI skill, plugin & MCP server security auditor with Trust Score, static rules & SARIF 2.1.0 | [Live Demo](https://ayushagarwal-code.github.io/SkillGuard/) | JavaScript |
 | **[nibble](https://github.com/ayushagarwal-code/nibble)** | Eight desktop pets with an appetite for clutter—feed unwanted files to them with 10-second Undo | [View Repo & .exe](https://github.com/ayushagarwal-code/nibble) | Electron / JS |
 | **[SubGuard](https://github.com/ayushagarwal-code/SubGuard)** | Offline bank & UPI CSV/PDF expense, double-charge & forgotten-subscription tracker (`Decimal` math) | [Live Demo](https://ayushagarwal-code.github.io/SubGuard/) | Python |
